@@ -1,0 +1,2 @@
+# DynamicRegistryEdgePy
+Python script
